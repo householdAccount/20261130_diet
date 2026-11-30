@@ -1,0 +1,161 @@
+<!doctype html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;600;700;800&display=swap" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    </head>
+    <body>
+        <header>
+            <div class="header-top">
+                <div class="header-title">たべろぐ🎶</div>
+                <div class="header-period"><span>第49週</span><span> 11/30(月) ～ 12/6(日)</span></div>
+            </div>
+            <div class="header-switch">
+                <button class="switch-btn-log">今週の記録</button>
+                <button class="switch-btn-foods">食品一覧</button>
+            </div>
+        </header>
+        <main>
+            <!-- ------------------------------------
+            ヒーローカード
+            ------------------------------------ -->
+            <div class="hero-container">
+                <div class="hero-card card">
+                    <div class="hero-title-row">目標カロリー・PFC</div>
+                    <div class="hero-calory-row">
+                        <div class="val-row">
+                            <div class="val-left">
+                                <div class="k-icon icon"><span>K</span></div>
+                                <span class="k-name">カロリー</span>                                
+                            </div>
+                            <div class="val-right">
+                                <span class="k-val">42,000</span>
+                                <span class="goal">/14,000kcal</span>
+                            </div>
+                        </div>
+                        <div class="track-row"><div class="k-fill fill"></div></div>
+                    </div>
+                    <div class="hero-pfc-row">
+                        <!-- P たんぱく質 -->
+                        <div class="p-row">
+                            <div class="val-row">
+                                <div class="val-left">
+                                    <span class="p-icon icon">P</span>
+                                    <span class="p-name">たんぱく質</span>
+                                </div>
+                                <div class="val-right">
+                                    <span class="p-val">8.3</span>
+                                    <span class="goal">/75g</span>
+                                </div>
+                            </div>
+                            <div class="track-row"><div class="p-fill fill"></div></div>
+                        </div>
+                        <!-- F 脂質 -->
+                        <div class="f-row">
+                            <div class="val-row">
+                                <div class="val-left">
+                                    <span class="f-icon icon">F</span>
+                                    <span class="f-name">脂質</span>
+                                </div>
+                                <div class="val-right">
+                                    <span class="f-val">28</span>
+                                    <span class="goal">/56g</span>
+                                </div>
+                            </div>
+                            <div class="track-row"><div class="f-fill fill"></div></div>
+                        </div>
+                        <!-- C 炭水化物 -->
+                        <div class="c-row">
+                            <div class="val-row">
+                                <div class="val-left">
+                                    <span class="c-icon icon">C</span>
+                                    <span class="c-name">炭水化物</span>
+                                </div>
+                                <div class="val-right">
+                                    <span class="c-val">240</span>
+                                    <span class="goal">/300g</span>
+                                </div>
+                            </div>
+                            <div class="track-row"><div class="c-fill fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- ------------------------------------
+            毎日カード
+            ------------------------------------ -->
+            <div class="log-container">
+                <div class="day-logs">
+                    <div class="top-bar">
+                        <div class="bar-date">12/6(日)</div>
+                        <div class="bar-kcal"><span>1700</span><span>kcal</span></div>
+                    </div>
+                    <div class="card-container">
+                        <div class="log-card card">
+                            <div class="log-title-row">
+                                <div class="log-title">ユダヨーグルト</div>
+                                <div class="log-time">昼食</div>
+                            </div>
+                            <div class="log-get-row">摂取量：200g</div>
+                            <div class="log-val-row">K:162kcal P:2g F:3g C:4g</div>
+                        </div>
+                        <div class="log-card card">
+                            <div class="log-title-row">
+                                <div class="log-title">ユダヨーグルト</div>
+                                <div class="log-time">昼食</div>
+                            </div>
+                            <div class="log-get-row">摂取量：200g</div>
+                            <div class="log-val-row">K:162kcal P:2g F:3g C:4g</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="day-logs">
+                    <div class="top-bar">
+                        <div class="bar-date">12/5(土)</div>
+                        <div class="bar-kcal"><span>1700</span><span>kcal</span></div>
+                    </div>
+                    <div class="card-container">
+                        <div class="log-card card">
+                            <div class="log-title-row">
+                                <div class="log-title">ユダヨーグルト</div>
+                                <div class="log-time">昼食</div>
+                            </div>
+                            <div class="log-get-row">摂取量：200g</div>
+                            <div class="log-val-row">K:162kcal P:2g F:3g C:4g</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="day-logs">
+                    <div class="top-bar">
+                        <div class="bar-date">12/4(金)</div>
+                        <div class="bar-kcal"><span>1700</span><span>kcal</span></div>
+                    </div>
+                    <div class="card-container">
+                        <div class="log-card card">
+                            <div class="log-title-row">
+                                <div class="log-title">ユダヨーグルト</div>
+                                <div class="log-time">昼食</div>
+                            </div>
+                            <div class="log-get-row">摂取量：200g</div>
+                            <div class="log-val-row">K:162kcal P:2g F:3g C:4g</div>
+                        </div>
+                        <div class="log-card card">
+                            <div class="log-title-row">
+                                <div class="log-title">ユダヨーグルト</div>
+                                <div class="log-time">昼食</div>
+                            </div>
+                            <div class="log-get-row">摂取量：200g</div>
+                            <div class="log-val-row">K:162kcal P:2g F:3g C:4g</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script src="config.js"></script>
+        <script src="script.js" defer></script>
+    </body>
+</html>
